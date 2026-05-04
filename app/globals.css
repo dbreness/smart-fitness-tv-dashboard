@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --font-display: Inter;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #080a0c;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(circle at 18% 0%, rgba(87, 217, 255, 0.12), transparent 26rem),
+    linear-gradient(135deg, #080a0c 0%, #101419 46%, #111712 100%);
+  color: #f7f8f4;
+  font-family: var(--font-display), Inter, system-ui, sans-serif;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+[tabindex]:focus-visible {
+  outline: 4px solid #c8ff3d;
+  outline-offset: 5px;
+}
+
+.fitness-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+.number-tabular {
+  font-variant-numeric: tabular-nums;
+}
