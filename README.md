@@ -49,3 +49,11 @@ npm run dev
 ```
 
 Luego abrir `http://localhost:3000`.
+
+## Publicación
+
+El sitio está preparado para GitHub Pages con export estático de Next.js. Cada push a `codex/initial-fitness-dashboard` ejecuta `.github/workflows/deploy-pages.yml` y publica `out/` en:
+
+```text
+https://dbreness.github.io/smart-fitness-tv-dashboard/
+```
